@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon foreground layer — a simple volume bar symbol.
+    The safe zone for adaptive icons is a centred 66dp circle within 108dp.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Central vertical bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,28 L58,28 L58,80 L50,80 Z" />
+
+    <!-- Left bar (shorter) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,40 L44,40 L44,68 L36,68 Z" />
+
+    <!-- Right bar (shorter) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,40 L72,40 L72,68 L64,68 Z" />
+</vector>

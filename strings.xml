@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volume Bar</string>
+
+    <!-- Section headers -->
+    <string name="section_controls">Service Controls</string>
+    <string name="section_appearance">Appearance</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">Start Floating Bar</string>
+    <string name="btn_stop">Stop Floating Bar</string>
+    <string name="btn_pick_color">Choose Colour…</string>
+
+    <!-- Labels -->
+    <string name="label_start_on_boot">Start automatically on device boot</string>
+    <string name="label_alpha">Transparency</string>
+    <string name="label_height">Bar Height (dp)</string>
+    <string name="label_width">Bar Width (dp)</string>
+    <string name="label_color">Bar Colour</string>
+
+    <!-- Hint card -->
+    <string name="hint_usage">Drag the floating bar up to raise media volume, or down to lower it.
+Drag left or right to position the bar; it will snap to the nearest screen edge.
+The bar does not block touches outside its area.</string>
+</resources>
